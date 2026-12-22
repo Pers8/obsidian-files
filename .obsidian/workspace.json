@@ -37,12 +37,22 @@
             "id": "301661f3780394cd",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "73a6df5fb30f1f4a",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
               "state": {
-                "currentVersion": "1.13.7"
+                "file": "Excalidraw/Drawing 2026-12-22 13.23.44.excalidraw.md"
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.13.7"
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-22 13.23.44.excalidraw"
             }
           },
           {
@@ -144,7 +154,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -621,12 +631,22 @@
             "state": {
               "type": "review-queue-list-view",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
+            }
+          },
+          {
+            "id": "64e3e10dbb8eaa3b",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
               "icon": "SpacedRepIcon",
               "title": "Notes Review Queue"
             }
           }
         ],
-        "currentTab": 38
+        "currentTab": 39
       }
     ],
     "direction": "horizontal",
@@ -651,13 +671,14 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "82a2a2516ac9a422",
+  "active": "12541e4c1cf184b3",
   "lastOpenFiles": [
+    "Excalidraw/Drawing 2026-12-22 13.23.44.excalidraw.md",
+    "Cover Letter (Peres).md",
     "IB/Economy.md",
     "IB/Comp Sci.md",
     "IB/📝Dashboard.md",
     "IB/Maths.md",
-    "Cover Letter (Peres).md",
     "Letter of Explanation Mom.md",
     "Untitled 8.md",
     "Cover Letter (Breal).md",
@@ -680,20 +701,8 @@
     "Style.md",
     "Séries et Séquences.md",
     "IA Comp Sci C-A.md",
-    "IA Comp Sci Appendix B.md",
     "assets/Pasted Image 20240505145113_501.png",
     "assets/Pasted image 20240406093519.png",
     "assets/Pasted image 20240406093427.png",
     "assets/Pasted image 20240406093414.png",
-    "assets/Pasted image 20240406093359.png",
-    "assets/Pasted image 20240406093341.png",
-    "assets/Pasted image 20240406093217.png",
-    "assets/Pasted image 20240406093023.png",
-    "Data Base.canvas",
-    "Untitled 1.loom",
-    "assets/Interpretation Ondes stationnaire 1.docx",
-    "assets/Interpretation Ondes stationnaire.docx",
-    "Interpretation Ondes stationnaire.docx",
-    "_Radioactiviteword.pdf"
-  ]
-}
+  
